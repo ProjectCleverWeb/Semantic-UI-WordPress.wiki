@@ -1,0 +1,7 @@
+## Navigation:
+- [Home](https://github.com/ProjectCleverWeb/Semantic-UI-WordPress/wiki)
+- [Getting Started](#)
+- [Breaking Down The Theme](#)
+- [Contributing](#)
+- [Getting Help](#)
+- [Special Thanks](#)
