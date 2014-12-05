@@ -1,4 +1,3 @@
-# Welcome to the wiki!
 ### Quick Navigation:
 - [Getting Started](#)
 - [Breaking Down The Theme](#)
