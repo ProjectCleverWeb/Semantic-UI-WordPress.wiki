@@ -16,3 +16,11 @@
 		Hello World!
 	</a>
 </p>
+
+### Rockstars
+
+There is only 1 way to become a rockstar, and that is to contribute some code.
+
+<p align="center">
+	<a href="https://github.com/bassjobsen"><img src="https://avatars.githubusercontent.com/u/954055?s=80" alt="Bass Jobsen"><br> @bassjobsen</a>
+</p>
