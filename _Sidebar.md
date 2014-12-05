@@ -5,3 +5,7 @@
 - [Contributing](#)
 - [Getting Help](#)
 - [Special Thanks](#)
+
+## Helpful Links
+- [Semantic UI on Github](#)
+- [Test Your Code](#)
