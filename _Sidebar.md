@@ -9,3 +9,6 @@
 ## Helpful Links
 - [Semantic UI on Github](#)
 - [Test Your Code](#)
+
+## Misc.
+- [Extended Version Plans](#)
