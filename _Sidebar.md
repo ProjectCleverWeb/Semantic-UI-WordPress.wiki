@@ -11,4 +11,4 @@
 - [Test Your Code](#)
 
 ## Misc.
-- [Extended Version Plans](#)
+- [Extended Version Plans](https://github.com/ProjectCleverWeb/Semantic-UI-WordPress/wiki/Extended-Version-Plans)
